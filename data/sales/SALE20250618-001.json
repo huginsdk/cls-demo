@@ -1,0 +1,62 @@
+{
+    "saleType": "E_INVOICE",
+    "documentTitle": "SALE20250618-001",
+    "customer": {
+        "name": "AYŞE KAYA",
+        "taxOffice": "ŞİŞLİ VD",
+        "taxId": "11111111112",
+        "sms": "05001234567",
+        "email": "ayse.kaya@example.com",
+        "addressInfo": {
+            "buildingNumber": "24",
+            "doorNumber": "5",
+            "streetName": "Nispetiye Cad.",
+            "district": "Beşiktaş",
+            "city": "İstanbul",
+            "country": "TR"
+        }
+    },
+    "items": [
+        {
+            "name": "KADIN KOT CEKET",
+            "departmentId": 1,
+            "quantity": 1,
+            "unit": "AD",
+            "unitPrice": "600.00",
+            "amount": "600.00",
+            "vatRate": 20,
+            "discount": {
+                "rate": 15,
+                "description": "%15 SEZON İNDİRİMİ"
+            }
+        },
+        {
+            "name": "DERİ AYAKKABI",
+            "departmentId": 2,
+            "quantity": 1,
+            "unit": "AD",
+            "unitPrice": "750.00",
+            "amount": "750.00",
+            "vatRate": 20,
+            "discount": {
+                "amount": "50.00",
+                "description": "50₺ İNDİRİM KAMPANYASI"
+            }
+        }
+    ],
+    "totals": {
+        "documentTotal": "1000.00",
+        "netTotal": "900.00",
+        "discounts": [
+            {
+                "amount": "100.00",
+                "description": "100₺ Yeni Sezon Kampanyası"
+            }
+        ]
+    },
+    "footerNotes": [
+        " **** İYİ GÜNLER ****",
+        " www.hugin.com.tr",
+        " 0212 212 2121"
+    ]
+}

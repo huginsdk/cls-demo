@@ -1,0 +1,16 @@
+services:
+  - type: web
+    name: hugin-cloud-link
+    runtime: python
+    plan: free
+    autoDeploy: false
+    rootDir: examples/fastapi
+    buildCommand: pip install -r requirements.txt
+    startCommand: uvicorn app.main:app --host 0.0.0.0 --port $PORT
+    envVars:
+      - key: CLS_API_KEY
+        sync: false
+      - key: CLS_BASE_PATH
+        value: /hugin/v1
+      - key: PYTHON_VERSION
+        value: "3.11.11"

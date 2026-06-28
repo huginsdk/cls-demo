@@ -1,0 +1,5 @@
+{
+  "code": "ERR_RECEIPT_LIMIT_EXCEEDED",
+  "title": "Fiş limiti aşıldı",
+  "description": "Fiş limiti kanuni sınır üzerinde, fatura kullanılması zorunludur."
+}

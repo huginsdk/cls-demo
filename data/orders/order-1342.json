@@ -1,0 +1,57 @@
+{
+  "orderName": "Masa 4",
+  "documentType": "E_INVOICE",
+  "documentTitle": "ABC232322202500789",
+  "documentDate": "20250619",
+  "isWaybill": "false",
+  "customer": {
+    "name": "Ali Yılmaz",
+    "taxId": "12345678901",
+    "taxOffice": "MASLAK VD",
+    "email": "",
+    "sms": ""
+  },
+  "items": [
+    {
+      "name": "SCHWEPPES KOK.2",
+      "amount": "150.00",
+      "vatRate": 10,
+      "barcode": "7668",
+      "referenceCode": "",
+      "discount": {
+        "rate": 10,
+        "code": "",
+        "note": "ÖZEL MÜŞTERİ İNDİRİMİ"
+      },
+      "salesPerson": 0,
+      "itemNotes": []
+    }
+  ],
+  "allowedPaymentTypes": [
+    "CASH",
+    "CHECK",
+    "EFT_POS.QR",
+    "EFT_POS.PINPAD",
+    "EFT_POS.NFC",
+    "EFT_POS.ICC",
+    "EFT_POS.SPLIT"
+  ],
+  "checkDiscountOnPaymentAttempt": [
+    "CASH",
+    "CHECK",
+    "EFT_POS.NFC",
+    "EFT_POS.ICC"
+  ],
+  "totals": {
+    "documentTotal": "500.00",
+    "discount": {
+      "amount": "20.00",
+      "code": "CRM001",
+      "note": "ÖZEL MÜŞTERİ İNDİRİMİ"
+    }
+  },
+  "footerNotes": [
+    " **** İYİ GÜNLER ****",
+    " 0212 212 2121"
+  ]
+}

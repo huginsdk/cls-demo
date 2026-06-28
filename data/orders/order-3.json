@@ -1,0 +1,44 @@
+{
+  "orderName": "Masa 3",
+  "documentType": "E_INVOICE",
+  "documentTitle": "ABC232322202502003",
+  "documentDate": "20250619",
+  "isWaybill": "false",
+  "customer": {
+    "name": "Ayşe Demir",
+    "taxId": "98765432109",
+    "taxOffice": "KADIKÖY VD",
+    "email": "",
+    "sms": ""
+  },
+  "items": [
+    {
+      "name": "LATTE",
+      "amount": "1200.00",
+      "vatRate": 10,
+      "barcode": "1001",
+      "referenceCode": "",
+      "discount": {
+        "rate": 0,
+        "code": "",
+        "note": ""
+      },
+      "salesPerson": 0,
+      "itemNotes": []
+    }
+  ],
+  "allowedPaymentTypes": [
+    "CASH",
+    "EFT_POS.NFC",
+    "EFT_POS.ICC"
+  ],
+  "checkDiscountOnPaymentAttempt": [
+    "CASH"
+  ],
+  "totals": {
+    "documentTotal": "1200.00"
+  },
+  "footerNotes": [
+    " **** İYİ GÜNLER ****"
+  ]
+}
